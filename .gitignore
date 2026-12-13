@@ -1,0 +1,24 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Mac system files
+.DS_Store
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Dataset files
+Data/
+dataset/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Logs
+*.log
