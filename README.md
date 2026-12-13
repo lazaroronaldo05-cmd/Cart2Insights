@@ -131,6 +131,27 @@ Cart2Insights/
 ├── .gitignore
 └── README.md
 
+## 📸 Dashboard Screenshots
+
+### 1. Business Overview
+![Dashboard Overview](images/01_dashboard_overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](images/02_sales_analysis.png)
+
+### 3. Customer Analysis
+![Customer Analysis](images/03_customer_analysis.png)
+
+### 4. Seller & Product Analysis
+![Seller and Product Analysis](images/04_seller_product_analysis.png)
+
+### 5. Delivery Analysis
+![Delivery Analysis](images/05_delivery_analysis.png)
+
+### 6. Business Insights
+![Business Insights](images/06_business_insights.png)
+
+
 ⚙️ Installation & Setup
 
 1. Clone the repository
