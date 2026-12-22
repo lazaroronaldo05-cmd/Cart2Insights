@@ -105,7 +105,7 @@ The dashboard automatically updates its KPIs, charts and business insights based
 
 It also includes a MySQL password-based connection interface.
 
-📂 Project Structure
+📁 Project Structure
 
 Cart2Insights/
 │
@@ -125,8 +125,8 @@ Cart2Insights/
 │   └── Carts2Insights_ER_Diagram.png
 │
 ├── Old codes/
-├── Data/              (excluded from GitHub)
-├── venv/              (excluded from GitHub)
+├── Data/ (excluded from GitHub)
+├── venv/ (excluded from GitHub)
 ├── requirements.txt
 ├── .gitignore
 └── README.md
